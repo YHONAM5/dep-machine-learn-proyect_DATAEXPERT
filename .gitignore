@@ -1,0 +1,16 @@
+# Ignore DataSet Preproced
+
+
+# Salida de Graficos
+
+
+# Tests
+
+tests/
+
+# Buenas practicas / convenciones
+
+pyproject.toml
+
+# Entorno virtual
+ProFinal
